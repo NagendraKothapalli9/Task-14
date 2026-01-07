@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cred Using axios</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="bg-dark text-white">
+  <!--  container start -->
+    <div class="container mt-2">
+     <div class="row">
+      <div class="col-sm-12 col-lg-4  d-grid justify-content-center">
+        <!-- form start -->
+          <p class="fs-3  mt-5">Enter Employe Details</p>
+           <input type="hidden" id="id">
+         <div class="form-group  pt-2 ">
+           <label for="name" class="form-label">Employee Name :</label>
+           <input type="text" name="name" id="name" class="form-control w-100">
+           <p id="demo" class="text-danger"></p>
+         </div>
+        <div class="form-group  pt-2 ">
+           <label for="email" class="form-label">Email :</label>
+           <input type="email" name="email" id="email" class="form-control w-100">
+           <p id="demo1" class="text-danger"></p>
+        </div>
+        <div class="form-group  pt-2 ">
+           <label for="mobile" class="form-label">Mobile :</label>
+           <input type="number" name="mobile" id="mobile" class="form-control w-100">
+           <p id="demo2" class="text-danger"></p>
+        </div>
+        <div class="form-group  pt-2 ">
+          <label for="email" class="form-label">Status :</label>
+          <select class="form-select w-100" aria-label="Default select example" id="status">
+          <option selected value=" ">select</option>
+          <option value="Active">Active</option>
+          <option value="Inactive">Inactive</option>
+           </select>
+         <p id="demo3" class="text-danger"></p>
+       </div>
+       <!-- form stop -->
+        <!-- buttons start -->
+    <div class="d-flex">
+    <button id="addBtn" class="btn btn-info  mt-2 ms-5 p-1" onclick="createEmploye()">Add</button>
+    <button id="updateBtn" class="btn btn-warning mt-2 ms-5 p-1" style="display: none;" onclick=" updateEmploye()">Update</button>
+    <button onclick="clearForm()" class="btn btn-danger mt-2 ms-4 p-1">Cancel</button>
+    </div>
+</div>
+<div class="col-lg-8 col-sm-12 mt-5 d-grid justify-content-center">
+   <!-- employe details start -->
+     <p class="fs-3 text-center">Current Employe details</p>
+    <!-- <button id="show" class="btn btn-warning"  onclick="getEmploye()">Show Employe Details</button> -->
+   <!-- table start -->
+  <table class="table table-bordered mt-4 overflow-y-scroll d-none d-lg-block" id="th" style="height: 400px;">
+  <thead>
+    <tr >
+      <th class="text-danger text-center">Name</th>
+      <th class="text-danger text-center">Email</th>
+      <th class="text-danger text-center">Mobile</th>
+      <th class="text-danger text-center">Status</th>
+      <th class="text-danger text-center">Edit</th>
+      <th class="text-danger text-center">Delete</th>
+    </tr>
+  </thead>
+  <tbody id="employeList" class="bg-secondary">
+    
+  </tbody>
+</table>
+<!-- card start -->
+ <div id="card"  >
+
+ </div>
+</div>
+</div>
+</div>
+    <script src="./index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
